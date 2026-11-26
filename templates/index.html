@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adan Altaf — Python Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="bg-dots" id="bgDots"></div>
+
+<nav class="nav">
+  <a href="#home" class="logo">AA<span>.</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a href="#home" data-target="home">Home</a>
+    <a href="#about" data-target="about">About</a>
+    <a href="#stack" data-target="stack">Stack</a>
+    <a href="#experience" data-target="experience">Experience</a>
+    <a href="#projects" data-target="projects">Projects</a>
+    <a href="#contact" data-target="contact">Contact</a>
+  </div>
+</nav>
+
+<div class="email-strip">adanaltaf2@gmail.com</div>
+
+<div class="scroll-track"><div class="scroll-fill" id="scrollFill"></div></div>
+
+<main class="scroller" id="scroller">
+
+  <!-- HOME -->
+  <section class="panel" id="home">
+    <div class="panel-inner">
+      <h1 class="display">
+        PYTHON<br><span class="outline">DEVELOPER</span>
+      </h1>
+      <p class="lead">Hi! I'm <strong>Adan</strong>. A fresh BSCS graduate who builds real, working software with Python &mdash; from AI-powered detection systems to data pipelines and Flask web apps.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn-fill">Let's Talk</a>
+        <span class="status-dot"><i></i>Open to Python Developer roles</span>
+      </div>
+    </div>
+    <div class="stat-rail">
+      <div class="stat"><span class="num">3</span><span class="label">Internships Completed</span></div>
+      <div class="stat"><span class="num">6</span><span class="label">Projects Shipped</span></div>
+      <div class="stat"><span class="num">2026</span><span class="label">BSCS Graduate</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="panel" id="about">
+    <div class="panel-inner">
+      <p class="quote">I believe in building software end&#8209;to&#8209;end &mdash; scraping and cleaning real data, training models that work, and shipping them as interfaces people can actually use.</p>
+      <hr class="rule">
+      <h2 class="sub">This is me.</h2>
+      <div class="about-grid">
+        <h3>Hi, I'm Adan.</h3>
+        <div class="about-text">
+          <p>I'm a Python developer who recently completed my BSCS at the University of Agriculture Faisalabad. I picked up hands&#8209;on experience through internships at CodeAlpha and D&#8209;POXY Logics, working across Python development, machine learning, and frontend.</p>
+          <p>My approach is practical: I'd rather ship a working Flask app than just talk theory. I'm based in Gojra, Pakistan, and currently looking for my first full&#8209;time role as a Python Developer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="panel" id="stack">
+    <div class="panel-inner">
+      <p class="eyebrow"><span class="star">&#10022;</span> MY STACK</p>
+      <div class="stack-row">
+        <h3 class="stack-cat">CORE</h3>
+        <div class="chip-grid">
+          <div class="chip"><span class="chip-mark">PY</span>Python</div>
+          <div class="chip"><span class="chip-mark">FL</span>Flask</div>
+          <div class="chip"><span class="chip-mark">ML</span>TensorFlow / Keras</div>
+        </div>
+      </div>
+      <div class="stack-row">
+        <h3 class="stack-cat">DATA</h3>
+        <div class="chip-grid">
+          <div class="chip"><span class="chip-mark">PD</span>pandas</div>
+          <div class="chip"><span class="chip-mark">BS</span>BeautifulSoup</div>
+          <div class="chip"><span class="chip-mark">MP</span>Matplotlib</div>
+        </div>
+      </div>
+      <div class="stack-row dim-row">
+        <h3 class="stack-cat">FRONTEND</h3>
+        <div class="chip-grid">
+          <div class="chip"><span class="chip-mark">H5</span>HTML5</div>
+          <div class="chip"><span class="chip-mark">C3</span>CSS3</div>
+          <div class="chip"><span class="chip-mark">JS</span>JavaScript</div>
+          <div class="chip"><span class="chip-mark">TW</span>Tailwind CSS</div>
+        </div>
+      </div>
+      <div class="stack-row dim-row">
+        <h3 class="stack-cat">TOOLS</h3>
+        <div class="chip-grid">
+          <div class="chip"><span class="chip-mark">GIT</span>Git &amp; GitHub</div>
+          <div class="chip"><span class="chip-mark">VS</span>VS Code</div>
+          <div class="chip"><span class="chip-mark">DB</span>SQLite</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="panel" id="experience">
+    <div class="panel-inner">
+      <p class="eyebrow"><span class="star">&#10022;</span> MY EXPERIENCE</p>
+
+      <div class="job">
+        <p class="job-co">D-POXY Logics</p>
+        <h3 class="job-title">Frontend &amp; Machine Learning Intern</h3>
+        <p class="job-date">Apr 2026 &ndash; May 2026</p>
+      </div>
+      <div class="job">
+        <p class="job-co">CodeAlpha</p>
+        <h3 class="job-title">Python Developer Intern</h3>
+        <p class="job-date">Feb 2026 &ndash; Mar 2026</p>
+      </div>
+      <div class="job">
+        <p class="job-co">Personal Projects</p>
+        <h3 class="job-title">Frontend Developer (Trainee)</h3>
+        <p class="job-date">2024 &ndash; 2026</p>
+      </div>
+
+      <p class="eyebrow edu-eyebrow"><span class="star">&#10022;</span> EDUCATION</p>
+      <div class="job">
+        <p class="job-co">University of Agriculture Faisalabad</p>
+        <h3 class="job-title">BSCS &mdash; Computer Science</h3>
+        <p class="job-date">2022 &ndash; 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="panel" id="projects">
+    <div class="panel-inner">
+      <p class="eyebrow"><span class="star">&#10022;</span> SELECTED PROJECTS</p>
+
+      <a class="proj" href="https://github.com/adanaltaf/final-year-project" target="_blank" rel="noopener">
+        <span class="proj-no">_01.</span>
+        <div>
+          <h3 class="proj-title">WildEye</h3>
+          <div class="proj-tags"><span>Python</span><span>Flask</span><span>TensorFlow</span><span>OpenCV</span></div>
+        </div>
+        <span class="proj-arrow">&#8594;</span>
+      </a>
+
+      <a class="proj" href="https://github.com/adanaltaf/exam-seating-arrangement-system" target="_blank" rel="noopener">
+        <span class="proj-no">_02.</span>
+        <div>
+          <h3 class="proj-title">Exam Seating System</h3>
+          <div class="proj-tags"><span>Python</span><span>Flask</span><span>SQLite</span></div>
+        </div>
+        <span class="proj-arrow">&#8594;</span>
+      </a>
+
+      <a class="proj" href="https://github.com/adanaltaf/web-scraper-analyzer" target="_blank" rel="noopener">
+        <span class="proj-no">_03.</span>
+        <div>
+          <h3 class="proj-title">Web Scraper + Data Analyzer</h3>
+          <div class="proj-tags"><span>BeautifulSoup</span><span>pandas</span><span>Matplotlib</span></div>
+        </div>
+        <span class="proj-arrow">&#8594;</span>
+      </a>
+
+      <a class="proj" href="https://github.com/adanaltaf/codealpha-chatbot" target="_blank" rel="noopener">
+        <span class="proj-no">_04.</span>
+        <div>
+          <h3 class="proj-title">AI Chatbot</h3>
+          <div class="proj-tags"><span>Python</span><span>NLP</span><span>Flask</span></div>
+        </div>
+        <span class="proj-arrow">&#8594;</span>
+      </a>
+
+      <a class="proj" href="https://github.com/adanaltaf/codealpha-stockdefinee" target="_blank" rel="noopener">
+        <span class="proj-no">_05.</span>
+        <div>
+          <h3 class="proj-title">Stock Investment Calculator</h3>
+          <div class="proj-tags"><span>Python</span><span>Data Analysis</span></div>
+        </div>
+        <span class="proj-arrow">&#8594;</span>
+      </a>
+
+      <a class="proj" href="https://github.com/adanaltaf/codealpha-hangman" target="_blank" rel="noopener">
+        <span class="proj-no">_06.</span>
+        <div>
+          <h3 class="proj-title">Hangman Game</h3>
+          <div class="proj-tags"><span>Python</span></div>
+        </div>
+        <span class="proj-arrow">&#8594;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="panel" id="contact">
+    <div class="panel-inner contact-inner">
+      <p class="contact-pre">Have a role in mind?</p>
+      <a href="mailto:adanaltaf2@gmail.com" class="contact-email">adanaltaf2@gmail.com</a>
+      <div class="contact-links">
+        <a href="tel:+923468697192">+92 346 8697192</a>
+        <span>/</span>
+        <a href="https://www.linkedin.com/in/adan-altaf-2338153a9/" target="_blank" rel="noopener">LinkedIn</a>
+        <span>/</span>
+        <a href="https://github.com/adanaltaf" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="footer-note">Designed &amp; built by Adan Altaf</p>
+    </div>
+  </section>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
